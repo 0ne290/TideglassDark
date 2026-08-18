@@ -1,0 +1,38 @@
+<idea-plugin>
+  <id>dev.tideglass.dark</id>
+  <name>Tideglass Dark</name>
+  <vendor>Tideglass</vendor>
+  <version>1.0.0</version>
+
+  <description><![CDATA[
+<p><b>Dark UI theme and editor color scheme for IntelliJ-based IDEs.</b></p>
+<p>Tideglass Dark gives the IDE interface and code editor one consistent visual language: deep blue-slate surfaces, cold blue/cyan/mint/jade syntax colors, and restrained amber accents for strings, numbers, constants, and other data-like content.</p>
+<ul>
+  <li><b>Full UI theme</b> for tool windows, tabs, popups, menus, controls, status areas, and editor chrome.</li>
+  <li><b>Editor color scheme</b> with semantic separation for classes, interfaces, enums, methods, parameters, locals, fields, namespaces, control flow, control transfer, punctuation, brackets, and literals where the host IDE/language plugin exposes those roles.</li>
+  <li><b>C# semantic accents</b> for construction keywords (<code>new</code>, <code>typeof</code>, <code>nameof</code>), pattern keywords (<code>is</code>, <code>not</code>, <code>and</code>, <code>or</code>), and <code>async</code>/<code>await</code>.</li>
+  <li>Color mappings for common project files including C#, JSON, YAML, Docker/Docker Compose, Markdown, Protobuf, HTML/CSS, JavaScript/TypeScript, PowerShell, Bash, Python, SQL, XML, and MSBuild-style files.</li>
+  <li>No telemetry, analytics, accounts, or network requests.</li>
+</ul>
+<p>Tideglass Dark is designed for long development sessions where syntax should remain expressive and easy to parse without turning the editor into a rainbow.</p>
+]]></description>
+
+  <change-notes><![CDATA[
+<h3>1.0.0</h3>
+<ul>
+  <li>Initial JetBrains Marketplace release.</li>
+  <li>Full Tideglass Dark UI theme and editor color scheme.</li>
+  <li>C# lexical semantic accents for construction, pattern, and async keywords.</li>
+  <li>Conservative release: experimental structural renderers were intentionally removed.</li>
+</ul>
+]]></change-notes>
+
+  <idea-version since-build="262"/>
+
+  <depends>com.intellij.modules.platform</depends>
+
+  <extensions defaultExtensionNs="com.intellij">
+    <themeProvider id="8b3327d5-69ce-4bc2-a4f1-2e9a57f496bf" path="/themes/TideglassDark.theme.json"/>
+    <editorFactoryListener implementation="dev.tideglass.editor.TideglassEditorFactoryListener"/>
+  </extensions>
+</idea-plugin>

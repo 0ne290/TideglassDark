@@ -1,0 +1,7081 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<scheme name="Tideglass Dark" version="142" parent_scheme="Darcula">
+  
+  
+  
+  
+  
+  
+  
+  
+  <option name="FONT_SCALE" value="1.0"/>
+  
+  
+  
+  
+  
+  
+  
+  
+  <metaInfo>
+    
+    
+    
+    
+    
+    
+    
+    
+    <property name="ide">Rider</property>
+    
+    
+    
+    
+    
+    
+    
+    
+    <property name="ideVersion">2026.2.0.2.0.0</property>
+    
+    
+    
+    
+  
+  
+    
+    
+    <property name="description">Final Tideglass Z2B palette on the Visual Studio Dark semantic skeleton. Adds only conservative semantic color splits; geometry and overall visual DNA stay unchanged.</property>
+    
+    
+  
+  
+  </metaInfo>
+  
+  
+  
+  
+  
+  
+  
+  
+  <option name="LINE_SPACING" value="1.2"/>
+  
+  
+  
+  
+  
+  
+  
+  
+  <option name="EDITOR_FONT_SIZE" value="12"/>
+  
+  
+  
+  
+  
+  
+  
+  
+  <option name="EDITOR_FONT_NAME" value="JetBrains Mono"/>
+  
+  
+  
+  
+  
+  
+  
+  
+  <colors>
+    
+    
+    
+    
+    
+    
+    
+    
+    <option name="BookmarkIcon.background" value="D8BD78"/>
+    
+    
+    
+    
+    
+    
+    
+    
+    <option name="CARET_ROW_COLOR" value="30434E"/>
+    
+    
+    
+    
+    
+    
+    
+    
+    <option name="CONSOLE_BACKGROUND_KEY" value="24313A"/>
+    
+    
+    
+    
+    
+    
+    
+    
+    <option name="DIFF_SEPARATORS_BACKGROUND" value="1F2B33"/>
+    
+    
+    
+    
+    
+    
+    
+    
+    <option name="DOCUMENTATION_COLOR" value="1F2B33"/>
+    
+    
+    
+    
+    
+    
+    
+    
+    <option name="ERROR_HINT" value="472F33"/>
+    
+    
+    
+    
+    
+    
+    
+    
+    <option name="GUTTER_BACKGROUND" value="24313A"/>
+    
+    
+    
+    
+    
+    
+    
+    
+    <option name="HTML_TAG_TREE_LEVEL0" value="79C4EC"/>
+    
+    
+    
+    
+    
+    
+    
+    
+    <option name="HTML_TAG_TREE_LEVEL1" value="7EDDA8"/>
+    
+    
+    
+    
+    
+    
+    
+    
+    <option name="HTML_TAG_TREE_LEVEL2" value="67D2DA"/>
+    
+    
+    
+    
+    
+    
+    
+    
+    <option name="HTML_TAG_TREE_LEVEL3" value="91C3E5"/>
+    
+    
+    
+    
+    
+    
+    
+    
+    <option name="HTML_TAG_TREE_LEVEL4" value="98D29D"/>
+    
+    
+    
+    
+    
+    
+    
+    
+    <option name="HTML_TAG_TREE_LEVEL5" value="79C4EC"/>
+    
+    
+    
+    
+    
+    
+    
+    
+    <option name="INDENT_GUIDE" value="354852"/>
+    
+    
+    
+    
+    
+    
+    
+    
+    <option name="INFORMATION_HINT" value="314956"/>
+    
+    
+    
+    
+    
+    
+    
+    
+    <option name="LINE_NUMBERS_COLOR" value="899FA9"/>
+    
+    
+    
+    
+    
+    
+    
+    
+    <option name="LINE_NUMBER_ON_CARET_ROW_COLOR" value="C2D4DC"/>
+    
+    
+    
+    
+    
+    
+    
+    
+    <option name="LOOKUP_COLOR" value="1F2B33"/>
+    
+    
+    
+    
+    
+    
+    
+    
+    <option name="MnemonicIcon.background" value="4A4430"/>
+    
+    
+    
+    
+    
+    
+    
+    
+    <option name="MnemonicIcon.borderColor" value="D8BD78"/>
+    
+    
+    
+    
+    
+    
+    
+    
+    <option name="MnemonicIcon.foreground" value="C2D4DC"/>
+    
+    
+    
+    
+    
+    
+    
+    
+    <option name="QUESTION_HINT" value="3A5966"/>
+    
+    
+    
+    
+    
+    
+    
+    
+    <option name="RECURSIVE_CALL_ATTRIBUTES" value="72CED0"/>
+    
+    
+    
+    
+    
+    
+    
+    
+    <option name="SELECTION_BACKGROUND" value="456170"/>
+    
+    
+    
+    
+  
+  
+  
+  
+    <option name="STRING_CONTENT_INDENT_GUIDE" value="354852"/>
+    <option name="VISUAL_INDENT_GUIDE" value="354852"/>
+    <option name="SELECTED_INDENT_GUIDE" value="71DAD6"/>
+    <option name="MATCHED_BRACES_INDENT_GUIDE_COLOR" value="71DAD6"/>
+  </colors>
+  
+  
+  
+  
+  
+  
+  
+  
+  <attributes>
+    
+    
+    
+    
+    
+    
+    
+    
+    <option name="CODE_VISION_DEFAULT">
+      
+      
+      
+      
+      
+      
+      
+      
+      <value>
+        
+        
+        
+        
+        
+        
+        
+        
+        <option name="FOREGROUND" value="899FA9"/>
+        
+        
+        
+        
+      
+      
+      
+      
+      </value>
+      
+      
+      
+      
+    
+    
+    
+    
+    </option>
+    
+    
+    
+    
+    
+    
+    
+    
+    <option name="CODE_VISION_HOVERED">
+      
+      
+      
+      
+      
+      
+      
+      
+      <value>
+        
+        
+        
+        
+        
+        
+        
+        
+        <option name="FOREGROUND" value="82CFF0"/>
+        
+        
+        
+        
+      
+      
+      
+      
+      </value>
+      
+      
+      
+      
+    
+    
+    
+    
+    </option>
+    
+    
+    
+    
+    
+    
+    
+    
+    <option name="CONSOLE_BLACK_OUTPUT">
+      
+      
+      
+      
+      
+      
+      
+      
+      <value>
+        
+        
+        
+        
+        
+        
+        
+        
+        <option name="FOREGROUND" value="E9F2F6"/>
+        
+        
+        
+        
+      
+      
+      
+      
+      </value>
+      
+      
+      
+      
+    
+    
+    
+    
+    </option>
+    
+    
+    
+    
+    
+    
+    
+    
+    <option name="CONSOLE_BLUE_BRIGHT_OUTPUT">
+      
+      
+      
+      
+      
+      
+      
+      
+      <value>
+        
+        
+        
+        
+        
+        
+        
+        
+        <option name="FOREGROUND" value="82CFF0"/>
+        
+        
+        
+        
+      
+      
+      
+      
+      </value>
+      
+      
+      
+      
+    
+    
+    
+    
+    </option>
+    
+    
+    
+    
+    
+    
+    
+    
+    <option name="CONSOLE_BLUE_OUTPUT">
+      
+      
+      
+      
+      
+      
+      
+      
+      <value>
+        
+        
+        
+        
+        
+        
+        
+        
+        <option name="FOREGROUND" value="72B8D3"/>
+        
+        
+        
+        
+      
+      
+      
+      
+      </value>
+      
+      
+      
+      
+    
+    
+    
+    
+    </option>
+    
+    
+    
+    
+    
+    
+    
+    
+    <option name="CONSOLE_CYAN_BRIGHT_OUTPUT">
+      
+      
+      
+      
+      
+      
+      
+      
+      <value>
+        
+        
+        
+        
+        
+        
+        
+        
+        <option name="FOREGROUND" value="78E2C9"/>
+        
+        
+        
+        
+      
+      
+      
+      
+      </value>
+      
+      
+      
+      
+    
+    
+    
+    
+    </option>
+    
+    
+    
+    
+    
+    
+    
+    
+    <option name="CONSOLE_CYAN_OUTPUT">
+      
+      
+      
+      
+      
+      
+      
+      
+      <value>
+        
+        
+        
+        
+        
+        
+        
+        
+        <option name="FOREGROUND" value="61D5BC"/>
+        
+        
+        
+        
+      
+      
+      
+      
+      </value>
+      
+      
+      
+      
+    
+    
+    
+    
+    </option>
+    
+    
+    
+    
+    
+    
+    
+    
+    <option name="CONSOLE_DARKGRAY_OUTPUT">
+      
+      
+      
+      
+      
+      
+      
+      
+      <value>
+        
+        
+        
+        
+        
+        
+        
+        
+        <option name="FOREGROUND" value="667E89"/>
+        
+        
+        
+        
+      
+      
+      
+      
+      </value>
+      
+      
+      
+      
+    
+    
+    
+    
+    </option>
+    
+    
+    
+    
+    
+    
+    
+    
+    <option name="CONSOLE_ERROR_OUTPUT">
+      
+      
+      
+      
+      
+      
+      
+      
+      <value>
+        
+        
+        
+        
+        
+        
+        
+        
+        <option name="FOREGROUND" value="DC8288"/>
+        
+        
+        
+        
+      
+      
+      
+      
+      </value>
+      
+      
+      
+      
+    
+    
+    
+    
+    </option>
+    
+    
+    
+    
+    
+    
+    
+    
+    <option name="CONSOLE_GRAY_OUTPUT">
+      
+      
+      
+      
+      
+      
+      
+      
+      <value>
+        
+        
+        
+        
+        
+        
+        
+        
+        <option name="FOREGROUND" value="899FA9"/>
+        
+        
+        
+        
+      
+      
+      
+      
+      </value>
+      
+      
+      
+      
+    
+    
+    
+    
+    </option>
+    
+    
+    
+    
+    
+    
+    
+    
+    <option name="CONSOLE_GREEN_BRIGHT_OUTPUT">
+      
+      
+      
+      
+      
+      
+      
+      
+      <value>
+        
+        
+        
+        
+        
+        
+        
+        
+        <option name="FOREGROUND" value="91D0A5"/>
+        
+        
+        
+        
+      
+      
+      
+      
+      </value>
+      
+      
+      
+      
+    
+    
+    
+    
+    </option>
+    
+    
+    
+    
+    
+    
+    
+    
+    <option name="CONSOLE_GREEN_OUTPUT">
+      
+      
+      
+      
+      
+      
+      
+      
+      <value>
+        
+        
+        
+        
+        
+        
+        
+        
+        <option name="FOREGROUND" value="82C89B"/>
+        
+        
+        
+        
+      
+      
+      
+      
+      </value>
+      
+      
+      
+      
+    
+    
+    
+    
+    </option>
+    
+    
+    
+    
+    
+    
+    
+    
+    <option name="CONSOLE_MAGENTA_BRIGHT_OUTPUT">
+      
+      
+      
+      
+      
+      
+      
+      
+      <value>
+        
+        
+        
+        
+        
+        
+        
+        
+        <option name="FOREGROUND" value="B3D8F8"/>
+        
+        
+        
+        
+      
+      
+      
+      
+      </value>
+      
+      
+      
+      
+    
+    
+    
+    
+    </option>
+    
+    
+    
+    
+    
+    
+    
+    
+    <option name="CONSOLE_MAGENTA_OUTPUT">
+      
+      
+      
+      
+      
+      
+      
+      
+      <value>
+        
+        
+        
+        
+        
+        
+        
+        
+        <option name="FOREGROUND" value="9CBFE1"/>
+        
+        
+        
+        
+      
+      
+      
+      
+      </value>
+      
+      
+      
+      
+    
+    
+    
+    
+    </option>
+    
+    
+    
+    
+    
+    
+    
+    
+    <option name="CONSOLE_NORMAL_OUTPUT">
+      
+      
+      
+      
+      
+      
+      
+      
+      <value>
+        
+        
+        
+        
+        
+        
+        
+        
+        <option name="FOREGROUND" value="E9F2F6"/>
+        
+        
+        
+        
+      
+      
+      
+      
+      </value>
+      
+      
+      
+      
+    
+    
+    
+    
+    </option>
+    
+    
+    
+    
+    
+    
+    
+    
+    <option name="CONSOLE_RED_BRIGHT_OUTPUT">
+      
+      
+      
+      
+      
+      
+      
+      
+      <value>
+        
+        
+        
+        
+        
+        
+        
+        
+        <option name="FOREGROUND" value="E18A90"/>
+        
+        
+        
+        
+      
+      
+      
+      
+      </value>
+      
+      
+      
+      
+    
+    
+    
+    
+    </option>
+    
+    
+    
+    
+    
+    
+    
+    
+    <option name="CONSOLE_RED_OUTPUT">
+      
+      
+      
+      
+      
+      
+      
+      
+      <value>
+        
+        
+        
+        
+        
+        
+        
+        
+        <option name="FOREGROUND" value="DC8288"/>
+        
+        
+        
+        
+      
+      
+      
+      
+      </value>
+      
+      
+      
+      
+    
+    
+    
+    
+    </option>
+    
+    
+    
+    
+    
+    
+    
+    
+    <option name="CONSOLE_SYSTEM_OUTPUT">
+      
+      
+      
+      
+      
+      
+      
+      
+      <value>
+        
+        
+        
+        
+        
+        
+        
+        
+        <option name="FOREGROUND" value="9CBFE1"/>
+        
+        
+        
+        
+      
+      
+      
+      
+      </value>
+      
+      
+      
+      
+    
+    
+    
+    
+    </option>
+    
+    
+    
+    
+    
+    
+    
+    
+    <option name="CONSOLE_USER_INPUT">
+      
+      
+      
+      
+      
+      
+      
+      
+      <value>
+        
+        
+        
+        
+        
+        
+        
+        
+        <option name="FOREGROUND" value="82C89B"/>
+        
+        
+        
+        
+        
+        
+        
+        
+        <option name="FONT_TYPE" value="2"/>
+        
+        
+        
+        
+      
+      
+      
+      
+      </value>
+      
+      
+      
+      
+    
+    
+    
+    
+    </option>
+    
+    
+    
+    
+    
+    
+    
+    
+    <option name="CONSOLE_WHITE_OUTPUT">
+      
+      
+      
+      
+      
+      
+      
+      
+      <value>
+        
+        
+        
+        
+        
+        
+        
+        
+        <option name="FOREGROUND" value="10171F"/>
+        
+        
+        
+        
+      
+      
+      
+      
+      </value>
+      
+      
+      
+      
+    
+    
+    
+    
+    </option>
+    
+    
+    
+    
+    
+    
+    
+    
+    <option name="CONSOLE_YELLOW_BRIGHT_OUTPUT">
+      
+      
+      
+      
+      
+      
+      
+      
+      <value>
+        
+        
+        
+        
+        
+        
+        
+        
+        <option name="FOREGROUND" value="E4CA82"/>
+        
+        
+        
+        
+      
+      
+      
+      
+      </value>
+      
+      
+      
+      
+    
+    
+    
+    
+    </option>
+    
+    
+    
+    
+    
+    
+    
+    
+    <option name="CONSOLE_YELLOW_OUTPUT">
+      
+      
+      
+      
+      
+      
+      
+      
+      <value>
+        
+        
+        
+        
+        
+        
+        
+        
+        <option name="FOREGROUND" value="D8BD78"/>
+        
+        
+        
+        
+      
+      
+      
+      
+      </value>
+      
+      
+      
+      
+    
+    
+    
+    
+    </option>
+    
+    
+    
+    
+    
+    
+    
+    
+    <option name="CTRL_CLICKABLE">
+      
+      
+      
+      
+      
+      
+      
+      
+      <value>
+        
+        
+        
+        
+        
+        
+        
+        
+        <option name="FOREGROUND" value="82CFF0"/>
+        
+        
+        
+        
+        
+        
+        
+        
+        <option name="EFFECT_COLOR" value="82CFF0"/>
+        
+        
+        
+        
+        
+        
+        
+        
+        <option name="EFFECT_TYPE" value="1"/>
+        
+        
+        
+        
+      
+      
+      
+      
+      </value>
+      
+      
+      
+      
+    
+    
+    
+    
+    </option>
+    
+    
+    
+    
+    
+    
+    
+    
+    <option name="CUSTOM_KEYWORD4_ATTRIBUTES">
+      
+      
+      
+      
+      
+      
+      
+      
+      <value>
+        
+        
+        
+        
+        
+        
+        
+        
+        <option name="FOREGROUND" value="91D0BD"/>
+        
+        
+        
+        
+      
+      
+      
+      
+      </value>
+      
+      
+      
+      
+    
+    
+    
+    
+    </option>
+    
+    
+    
+    
+    
+    
+    
+    
+    <option name="CodeWithMe.USER_1_MARKER">
+      
+      
+      
+      
+      
+      
+      
+      
+      <value>
+        
+        
+        
+        
+        
+        
+        
+        
+        <option name="FOREGROUND" value="24313A"/>
+        
+        
+        
+        
+        
+        
+        
+        
+        <option name="BACKGROUND" value="4F853B"/>
+        
+        
+        
+        
+      
+      
+      
+      
+      </value>
+      
+      
+      
+      
+    
+    
+    
+    
+    </option>
+    
+    
+    
+    
+    
+    
+    
+    
+    <option name="CodeWithMe.USER_1_SELECTION">
+      
+      
+      
+      
+      
+      
+      
+      
+      <value>
+        
+        
+        
+        
+        
+        
+        
+        
+        <option name="BACKGROUND" value="4E6844"/>
+        
+        
+        
+        
+      
+      
+      
+      
+      </value>
+      
+      
+      
+      
+    
+    
+    
+    
+    </option>
+    
+    
+    
+    
+    
+    
+    
+    
+    <option name="CodeWithMe.USER_2_MARKER">
+      
+      
+      
+      
+      
+      
+      
+      
+      <value>
+        
+        
+        
+        
+        
+        
+        
+        
+        <option name="FOREGROUND" value="24313A"/>
+        
+        
+        
+        
+        
+        
+        
+        
+        <option name="BACKGROUND" value="3985A1"/>
+        
+        
+        
+        
+      
+      
+      
+      
+      </value>
+      
+      
+      
+      
+    
+    
+    
+    
+    </option>
+    
+    
+    
+    
+    
+    
+    
+    
+    <option name="CodeWithMe.USER_2_SELECTION">
+      
+      
+      
+      
+      
+      
+      
+      
+      <value>
+        
+        
+        
+        
+        
+        
+        
+        
+        <option name="BACKGROUND" value="436571"/>
+        
+        
+        
+        
+      
+      
+      
+      
+      </value>
+      
+      
+      
+      
+    
+    
+    
+    
+    </option>
+    
+    
+    
+    
+    
+    
+    
+    
+    <option name="CodeWithMe.USER_3_MARKER">
+      
+      
+      
+      
+      
+      
+      
+      
+      <value>
+        
+        
+        
+        
+        
+        
+        
+        
+        <option name="FOREGROUND" value="24313A"/>
+        
+        
+        
+        
+        
+        
+        
+        
+        <option name="BACKGROUND" value="A76570"/>
+        
+        
+        
+        
+      
+      
+      
+      
+      </value>
+      
+      
+      
+      
+    
+    
+    
+    
+    </option>
+    
+    
+    
+    
+    
+    
+    
+    
+    <option name="CodeWithMe.USER_3_SELECTION">
+      
+      
+      
+      
+      
+      
+      
+      
+      <value>
+        
+        
+        
+        
+        
+        
+        
+        
+        <option name="BACKGROUND" value="714950"/>
+        
+        
+        
+        
+      
+      
+      
+      
+      </value>
+      
+      
+      
+      
+    
+    
+    
+    
+    </option>
+    
+    
+    
+    
+    
+    
+    
+    
+    <option name="CodeWithMe.USER_4_MARKER">
+      
+      
+      
+      
+      
+      
+      
+      
+      <value>
+        
+        
+        
+        
+        
+        
+        
+        
+        <option name="FOREGROUND" value="24313A"/>
+        
+        
+        
+        
+        
+        
+        
+        
+        <option name="BACKGROUND" value="806EA6"/>
+        
+        
+        
+        
+      
+      
+      
+      
+      </value>
+      
+      
+      
+      
+    
+    
+    
+    
+    </option>
+    
+    
+    
+    
+    
+    
+    
+    
+    <option name="CodeWithMe.USER_4_SELECTION">
+      
+      
+      
+      
+      
+      
+      
+      
+      <value>
+        
+        
+        
+        
+        
+        
+        
+        
+        <option name="BACKGROUND" value="50416E"/>
+        
+        
+        
+        
+      
+      
+      
+      
+      </value>
+      
+      
+      
+      
+    
+    
+    
+    
+    </option>
+    
+    
+    
+    
+    
+    
+    
+    
+    <option name="CodeWithMe.USER_5_MARKER">
+      
+      
+      
+      
+      
+      
+      
+      
+      <value>
+        
+        
+        
+        
+        
+        
+        
+        
+        <option name="FOREGROUND" value="24313A"/>
+        
+        
+        
+        
+        
+        
+        
+        
+        <option name="BACKGROUND" value="A24E26"/>
+        
+        
+        
+        
+      
+      
+      
+      
+      </value>
+      
+      
+      
+      
+    
+    
+    
+    
+    </option>
+    
+    
+    
+    
+    
+    
+    
+    
+    <option name="CodeWithMe.USER_5_SELECTION">
+      
+      
+      
+      
+      
+      
+      
+      
+      <value>
+        
+        
+        
+        
+        
+        
+        
+        
+        <option name="BACKGROUND" value="734C3A"/>
+        
+        
+        
+        
+      
+      
+      
+      
+      </value>
+      
+      
+      
+      
+    
+    
+    
+    
+    </option>
+    
+    
+    
+    
+    
+    
+    
+    
+    <option name="CodeWithMe.USER_6_MARKER">
+      
+      
+      
+      
+      
+      
+      
+      
+      <value>
+        
+        
+        
+        
+        
+        
+        
+        
+        <option name="FOREGROUND" value="24313A"/>
+        
+        
+        
+        
+        
+        
+        
+        
+        <option name="BACKGROUND" value="A47A36"/>
+        
+        
+        
+        
+      
+      
+      
+      
+      </value>
+      
+      
+      
+      
+    
+    
+    
+    
+    </option>
+    
+    
+    
+    
+    
+    
+    
+    
+    <option name="CodeWithMe.USER_6_SELECTION">
+      
+      
+      
+      
+      
+      
+      
+      
+      <value>
+        
+        
+        
+        
+        
+        
+        
+        
+        <option name="BACKGROUND" value="76623F"/>
+        
+        
+        
+        
+      
+      
+      
+      
+      </value>
+      
+      
+      
+      
+    
+    
+    
+    
+    </option>
+    
+    
+    
+    
+    
+    
+    
+    
+    <option name="DEFAULT_BLOCK_COMMENT">
+      
+      
+      
+      
+      
+      
+      
+      
+      <value>
+        
+        
+        
+        
+        
+        
+        
+        
+        <option name="FOREGROUND" value="A29986"/>
+        
+        
+        
+        
+      
+      
+      
+      
+      </value>
+      
+      
+      
+      
+    
+    
+    
+    
+    </option>
+    
+    
+    
+    
+    
+    
+    
+    
+    <option name="DEFAULT_CLASS_NAME">
+      
+      
+      
+      
+      
+      
+      
+      
+      <value>
+        
+        
+        
+        
+        
+        
+        
+        
+        <option name="FOREGROUND" value="B3D8F8"/>
+        
+        
+        
+        
+      
+      
+      
+      
+      </value>
+      
+      
+      
+      
+    
+    
+    
+    
+    </option>
+    
+    
+    
+    
+    
+    
+    
+    
+    <option name="DEFAULT_COMMA">
+      
+      
+      
+      
+      
+      
+      
+      
+      <value>
+        
+        
+        
+        
+        
+        
+        <option name="FOREGROUND" value="A9BAC3"/>
+        
+        
+        
+      
+      
+      
+      </value>
+      
+      
+      
+      
+    
+    
+    
+    
+    </option>
+    
+    
+    
+    
+    
+    
+    
+    
+    <option name="DEFAULT_CONSTANT">
+      
+      
+      
+      
+      
+      
+      
+      
+      <value>
+        
+        
+        
+        
+        <option name="FOREGROUND" value="DCC986"/>
+        
+        
+      
+      
+      </value>
+      
+      
+      
+      
+    
+    
+    
+    
+    </option>
+    
+    
+    
+    
+    
+    
+    
+    
+    <option name="DEFAULT_DOC_COMMENT">
+      
+      
+      
+      
+      
+      
+      
+      
+      <value>
+        
+        
+        
+        
+        
+        
+        
+        
+        <option name="FOREGROUND" value="A29986"/>
+        
+        
+        
+        
+      
+      
+      
+      
+      </value>
+      
+      
+      
+      
+    
+    
+    
+    
+    </option>
+    
+    
+    
+    
+    
+    
+    
+    
+    <option name="DEFAULT_DOC_COMMENT_TAG">
+      
+      
+      
+      
+      
+      
+      
+      
+      <value>
+        
+        
+        
+        
+        
+        
+        
+        
+        <option name="FOREGROUND" value="9CBFE1"/>
+        
+        
+        
+        
+      
+      
+      
+      
+      </value>
+      
+      
+      
+      
+    
+    
+    
+    
+    </option>
+    
+    
+    
+    
+    
+    
+    
+    
+    <option name="DEFAULT_DOC_COMMENT_TAG_VALUE">
+      
+      
+      
+      
+      
+      
+      
+      
+      <value>
+        
+        
+        
+        
+        
+        
+        
+        
+        <option name="FOREGROUND" value="E8C071"/>
+        
+        
+        
+        
+      
+      
+      
+      
+      </value>
+      
+      
+      
+      
+    
+    
+    
+    
+    </option>
+    
+    
+    
+    
+    
+    
+    
+    
+    <option name="DEFAULT_DOC_MARKUP">
+      
+      
+      
+      
+      
+      
+      
+      
+      <value>
+        
+        
+        
+        
+        
+        
+        
+        
+        <option name="FOREGROUND" value="E4EFF3"/>
+        
+        
+        
+        
+      
+      
+      
+      
+      </value>
+      
+      
+      
+      
+    
+    
+    
+    
+    </option>
+    
+    
+    
+    
+    
+    
+    
+    
+    <option name="DEFAULT_FUNCTION_DECLARATION" baseAttributes="DEFAULT_IDENTIFIER"/>
+    
+    
+    
+    
+    
+    
+    
+    
+    <option name="DEFAULT_IDENTIFIER">
+      
+      
+      
+      
+      
+      
+      
+      
+      <value>
+        
+        
+        
+        
+        
+        
+        
+        
+        <option name="FOREGROUND" value="E4EFF3"/>
+        
+        
+        
+        
+      
+      
+      
+      
+      </value>
+      
+      
+      
+      
+    
+    
+    
+    
+    </option>
+    
+    
+    
+    
+    
+    
+    
+    
+    <option name="DEFAULT_INSTANCE_FIELD">
+      
+      
+      
+      
+      
+      
+      
+      
+      <value>
+        
+        
+        
+        
+        
+        
+        
+        
+        <option name="FOREGROUND" value="78D6A0"/>
+        
+        
+        
+        
+      
+      
+      
+      
+      </value>
+      
+      
+      
+      
+    
+    
+    
+    
+    </option>
+    
+    
+    
+    
+    
+    
+    
+    
+    <option name="DEFAULT_INSTANCE_METHOD">
+      
+      
+      
+      
+      
+      
+      
+      
+      <value>
+        
+        
+        
+        
+        
+        
+        
+        
+        <option name="FOREGROUND" value="61D5BC"/>
+        
+        
+        
+        
+      
+      
+      
+      
+      </value>
+      
+      
+      
+      
+    
+    
+    
+    
+    </option>
+    
+    
+    
+    
+    
+    
+    
+    
+    <option name="DEFAULT_INTERFACE_NAME">
+      
+      
+      
+      
+      
+      
+      
+      
+      <value>
+        
+        
+        
+        
+        
+        
+        
+        
+        <option name="FOREGROUND" value="94EBC7"/>
+        
+        
+        
+        
+      
+      
+      
+      
+      </value>
+      
+      
+      
+      
+    
+    
+    
+    
+    </option>
+    
+    
+    
+    
+    
+    
+    
+    
+    <option name="DEFAULT_KEYWORD">
+      
+      
+      
+      
+      
+      
+      
+      
+      <value>
+        
+        
+        
+        
+        
+        
+        
+        
+        <option name="FOREGROUND" value="72B8D3"/>
+        
+        
+        
+        
+      
+      
+      
+      
+      </value>
+      
+      
+      
+      
+    
+    
+    
+    
+    </option>
+    
+    
+    
+    
+    
+    
+    
+    
+    <option name="DEFAULT_LINE_COMMENT">
+      
+      
+      
+      
+      
+      
+      
+      
+      <value>
+        
+        
+        
+        
+        
+        
+        
+        
+        <option name="FOREGROUND" value="A29986"/>
+        
+        
+        
+        
+      
+      
+      
+      
+      </value>
+      
+      
+      
+      
+    
+    
+    
+    
+    </option>
+    
+    
+    
+    
+    
+    
+    
+    
+    <option name="DEFAULT_LOCAL_VARIABLE">
+      
+      
+      
+      
+      
+      
+      
+      
+      <value>
+        
+        
+        
+        
+        
+        
+        
+        
+        <option name="FOREGROUND" value="B4D0DA"/>
+        
+        
+        
+        
+      
+      
+      
+      
+      </value>
+      
+      
+      
+      
+    
+    
+    
+    
+    </option>
+    
+    
+    
+    
+    
+    
+    
+    
+    <option name="DEFAULT_NUMBER">
+      
+      
+      
+      
+      
+      
+      
+      
+      <value>
+        
+        
+        
+        
+        
+        
+        
+        
+        <option name="FOREGROUND" value="ECCD7D"/>
+        
+        
+        
+        
+      
+      
+      
+      
+      </value>
+      
+      
+      
+      
+    
+    
+    
+    
+    </option>
+    
+    
+    
+    
+    
+    
+    
+    
+    <option name="DEFAULT_PARAMETER">
+      
+      
+      
+      
+      
+      
+      
+      
+      <value>
+        
+        
+        
+        
+        
+        
+        
+        
+        <option name="FOREGROUND" value="62CDEE"/>
+        
+        
+        
+        
+      
+      
+      
+      
+      </value>
+      
+      
+      
+      
+    
+    
+    
+    
+    </option>
+    
+    
+    
+    
+    
+    
+    
+    
+    <option name="DEFAULT_REASSIGNED_LOCAL_VARIABLE" baseAttributes="DEFAULT_LOCAL_VARIABLE"/>
+    
+    
+    
+    
+    
+    
+    
+    
+    <option name="DEFAULT_REASSIGNED_PARAMETER" baseAttributes="DEFAULT_PARAMETER"/>
+    
+    
+    
+    
+    
+    
+    
+    
+    <option name="DEFAULT_SEMICOLON">
+      
+      
+      
+      
+      
+      
+      
+      
+      <value>
+        
+        
+        
+        
+        
+        
+        <option name="FOREGROUND" value="A9BAC3"/>
+        
+        
+        
+      
+      
+      
+      </value>
+      
+      
+      
+      
+    
+    
+    
+    
+    </option>
+    
+    
+    
+    
+    
+    
+    
+    
+    <option name="DEFAULT_STATIC_FIELD">
+      
+      
+      
+      
+      
+      
+      
+      
+      <value>
+        
+        
+        
+        
+        <option name="FOREGROUND" value="A8D59B"/>
+        
+        
+      
+      
+      </value>
+      
+      
+      
+      
+    
+    
+    
+    
+    </option>
+    
+    
+    
+    
+    
+    
+    
+    
+    <option name="DEFAULT_STATIC_METHOD">
+      
+      
+      
+      
+      
+      
+      
+      
+      <value>
+        
+        
+        
+        
+        
+        
+        
+        
+        <option name="FOREGROUND" value="61D5BC"/>
+        
+        
+        
+        
+      
+      
+      
+      
+      </value>
+      
+      
+      
+      
+    
+    
+    
+    
+    </option>
+    
+    
+    
+    
+    
+    
+    
+    
+    <option name="DEFAULT_STRING">
+      
+      
+      
+      
+      
+      
+      
+      
+      <value>
+        
+        
+        
+        
+        
+        
+        
+        
+        <option name="FOREGROUND" value="E8C071"/>
+        
+        
+        
+        
+      
+      
+      
+      
+      </value>
+      
+      
+      
+      
+    
+    
+    
+    
+    </option>
+    
+    
+    
+    
+    
+    
+    
+    
+    <option name="DEFAULT_VALID_STRING_ESCAPE">
+      
+      
+      
+      
+      
+      
+      
+      
+      <value>
+        
+        
+        
+        
+        
+        
+        
+        
+        <option name="FOREGROUND" value="E9CC79"/>
+        
+        
+        
+        
+      
+      
+      
+      
+      </value>
+      
+      
+      
+      
+    
+    
+    
+    
+    </option>
+    
+    
+    
+    
+    
+    
+    
+    
+    <option name="ERRORS_ATTRIBUTES">
+      
+      
+      
+      
+      
+      
+      
+      
+      <value>
+        
+        
+        
+        
+        
+        
+        
+        
+        <option name="EFFECT_COLOR" value="DC8288"/>
+        
+        
+        
+        
+        
+        
+        
+        
+        <option name="ERROR_STRIPE_COLOR" value="CF5B56"/>
+        
+        
+        
+        
+        
+        
+        
+        
+        <option name="EFFECT_TYPE" value="2"/>
+        
+        
+        
+        
+      
+      
+      
+      
+      </value>
+      
+      
+      
+      
+    
+    
+    
+    
+    </option>
+    
+    
+    
+    
+    
+    
+    
+    
+    <option name="EXECUTIONPOINT_ATTRIBUTES">
+      
+      
+      
+      
+      
+      
+      
+      
+      <value>
+        
+        
+        
+        
+        
+        
+        
+        
+        <option name="BACKGROUND" value="665001"/>
+        
+        
+        
+        
+        
+        
+        
+        
+        <option name="EFFECT_COLOR" value="9C7B01"/>
+        
+        
+        
+        
+      
+      
+      
+      
+      </value>
+      
+      
+      
+      
+    
+    
+    
+    
+    </option>
+    
+    
+    
+    
+    
+    
+    
+    
+    <option name="FOLDED_TEXT_ATTRIBUTES">
+      
+      
+      
+      
+      
+      
+      
+      
+      <value>
+        
+        
+        
+        
+        
+        
+        
+        
+        <option name="EFFECT_COLOR" value="899FA9"/>
+        
+        
+        
+        
+      
+      
+      
+      
+      </value>
+      
+      
+      
+      
+    
+    
+    
+    
+    </option>
+    
+    
+    
+    
+    
+    
+    
+    
+    <option name="FOLLOWED_HYPERLINK_ATTRIBUTES">
+      
+      
+      
+      
+      
+      
+      
+      
+      <value>
+        
+        
+        
+        
+        
+        
+        
+        
+        <option name="FOREGROUND" value="82CFF0"/>
+        
+        
+        
+        
+        
+        
+        
+        
+        <option name="BACKGROUND" value="24313A"/>
+        
+        
+        
+        
+        
+        
+        
+        
+        <option name="EFFECT_COLOR" value="82CFF0"/>
+        
+        
+        
+        
+        
+        
+        
+        
+        <option name="EFFECT_TYPE" value="1"/>
+        
+        
+        
+        
+      
+      
+      
+      
+      </value>
+      
+      
+      
+      
+    
+    
+    
+    
+    </option>
+    
+    
+    
+    
+    
+    
+    
+    
+    <option name="HTML_ATTRIBUTE_NAME">
+      
+      
+      
+      
+      
+      
+      
+      
+      <value>
+        
+        
+        
+        
+        
+        
+        
+        
+        <option name="FOREGROUND" value="9ADDB4"/>
+        
+        
+        
+        
+      
+      
+      
+      
+      </value>
+      
+      
+      
+      
+    
+    
+    
+    
+    </option>
+    
+    
+    
+    
+    
+    
+    
+    
+    <option name="HTML_ATTRIBUTE_VALUE">
+      
+      
+      
+      
+      
+      
+      
+      
+      <value>
+        
+        
+        
+        
+        
+        
+        
+        
+        <option name="FOREGROUND" value="D7BE90"/>
+        
+        
+        
+        
+      
+      
+      
+      
+      </value>
+      
+      
+      
+      
+    
+    
+    
+    
+    </option>
+    
+    
+    
+    
+    
+    
+    
+    
+    <option name="HTML_TAG">
+      
+      
+      
+      
+      
+      
+      
+      
+      <value>
+        
+        
+        
+        
+        
+        
+        
+        
+        <option name="FOREGROUND" value="8197A2"/>
+        
+        
+        
+        
+      
+      
+      
+      
+      </value>
+      
+      
+      
+      
+    
+    
+    
+    
+    </option>
+    
+    
+    
+    
+    
+    
+    
+    
+    <option name="HTML_TAG_NAME">
+      
+      
+      
+      
+      
+      
+      
+      
+      <value>
+        
+        
+        
+        
+        
+        
+        
+        
+        <option name="FOREGROUND" value="89BDEF"/>
+        
+        
+        
+        
+      
+      
+      
+      
+      </value>
+      
+      
+      
+      
+    
+    
+    
+    
+    </option>
+    
+    
+    
+    
+    
+    
+    
+    
+    <option name="IDENTIFIER_UNDER_CARET_ATTRIBUTES">
+      
+      
+      
+      
+      
+      
+      
+      
+      <value>
+        
+        
+        
+        
+        
+        
+        
+        
+        <option name="BACKGROUND" value="324B56"/>
+        
+        
+        
+        
+        
+        
+        
+        
+        <option name="ERROR_STRIPE_COLOR" value="4C6471"/>
+        
+        
+        
+        
+      
+      
+      
+      
+      </value>
+      
+      
+      
+      
+    
+    
+    
+    
+    </option>
+    
+    
+    
+    
+    
+    
+    
+    
+    <option name="JAVA_KEYWORD">
+      
+      
+      
+      
+      
+      
+      
+      
+      <value>
+        
+        
+        
+        
+        
+        
+        
+        
+        <option name="FOREGROUND" value="72B8D3"/>
+        
+        
+        
+        
+      
+      
+      
+      
+      </value>
+      
+      
+      
+      
+    
+    
+    
+    
+    </option>
+    
+    
+    
+    
+    
+    
+    
+    
+    <option name="JSON.PROPERTY_KEY">
+      
+      
+      
+      
+      
+      
+      
+      
+      <value>
+        
+        
+        
+        
+        
+        
+        
+        
+        <option name="FOREGROUND" value="A6E0B0"/>
+        
+        
+        
+        
+      
+      
+      
+      
+      </value>
+      
+      
+      
+      
+    
+    
+    
+    
+    </option>
+    
+    
+    
+    
+    
+    
+    
+    
+    <option name="LOG_DEBUG_OUTPUT">
+      
+      
+      
+      
+      
+      
+      
+      
+      <value>
+        
+        
+        
+        
+        
+        
+        
+        
+        <option name="FOREGROUND" value="899FA9"/>
+        
+        
+        
+        
+      
+      
+      
+      
+      </value>
+      
+      
+      
+      
+    
+    
+    
+    
+    </option>
+    
+    
+    
+    
+    
+    
+    
+    
+    <option name="LOG_ERROR_OUTPUT">
+      
+      
+      
+      
+      
+      
+      
+      
+      <value>
+        
+        
+        
+        
+        
+        
+        
+        
+        <option name="FOREGROUND" value="DC8288"/>
+        
+        
+        
+        
+      
+      
+      
+      
+      </value>
+      
+      
+      
+      
+    
+    
+    
+    
+    </option>
+    
+    
+    
+    
+    
+    
+    
+    
+    <option name="LOG_EXPIRED_ENTRY">
+      
+      
+      
+      
+      
+      
+      
+      
+      <value>
+        
+        
+        
+        
+        
+        
+        
+        
+        <option name="FOREGROUND" value="667E89"/>
+        
+        
+        
+        
+      
+      
+      
+      
+      </value>
+      
+      
+      
+      
+    
+    
+    
+    
+    </option>
+    
+    
+    
+    
+    
+    
+    
+    
+    <option name="LOG_INFO_OUTPUT">
+      
+      
+      
+      
+      
+      
+      
+      
+      <value>
+        
+        
+        
+        
+        
+        
+        
+        
+        <option name="FOREGROUND" value="82C89B"/>
+        
+        
+        
+        
+      
+      
+      
+      
+      </value>
+      
+      
+      
+      
+    
+    
+    
+    
+    </option>
+    
+    
+    
+    
+    
+    
+    
+    
+    <option name="LOG_VERBOSE_OUTPUT">
+      
+      
+      
+      
+      
+      
+      
+      
+      <value>
+        
+        
+        
+        
+        
+        
+        
+        
+        <option name="FOREGROUND" value="72B8D3"/>
+        
+        
+        
+        
+      
+      
+      
+      
+      </value>
+      
+      
+      
+      
+    
+    
+    
+    
+    </option>
+    
+    
+    
+    
+    
+    
+    
+    
+    <option name="LOG_WARNING_OUTPUT">
+      
+      
+      
+      
+      
+      
+      
+      
+      <value>
+        
+        
+        
+        
+        
+        
+        
+        
+        <option name="FOREGROUND" value="D8BD78"/>
+        
+        
+        
+        
+      
+      
+      
+      
+      </value>
+      
+      
+      
+      
+    
+    
+    
+    
+    </option>
+    
+    
+    
+    
+    
+    
+    
+    
+    <option name="MATCHED_BRACE_ATTRIBUTES">
+      
+      
+      
+      
+      
+      
+      
+      
+      <value>
+        
+        
+        
+        
+        
+        
+        
+        
+        <option name="BACKGROUND" value="3B626B"/>
+        
+        
+        
+        
+      
+        
+        
+        
+        <option name="FOREGROUND" value="E1FFF8"/>
+        
+        
+        
+      
+      
+      
+      </value>
+      
+      
+      
+      
+    
+    
+    
+    
+    </option>
+    
+    
+    
+    
+    
+    
+    
+    
+    <option name="NOT_TOP_FRAME_ATTRIBUTES">
+      
+      
+      
+      
+      
+      
+      
+      
+      <value>
+        
+        
+        
+        
+        
+        
+        
+        
+        <option name="BACKGROUND" value="405652"/>
+        
+        
+        
+        
+      
+      
+      
+      
+      </value>
+      
+      
+      
+      
+    
+    
+    
+    
+    </option>
+    
+    
+    
+    
+    
+    
+    
+    
+    <option name="NOT_USED_ELEMENT_ATTRIBUTES">
+      
+      
+      
+      
+      
+      
+      
+      
+      <value>
+        
+        
+        
+        
+        
+        
+        
+        
+        <option name="FOREGROUND" value="899FA9"/>
+        
+        
+        
+        
+      
+      
+      
+      
+      </value>
+      
+      
+      
+      
+    
+    
+    
+    
+    </option>
+    
+    
+    
+    
+    
+    
+    
+    
+    <option name="REFERENCE_HYPERLINK_COLOR">
+      
+      
+      
+      
+      
+      
+      
+      
+      <value>
+        
+        
+        
+        
+        
+        
+        
+        
+        <option name="EFFECT_COLOR" value="FF"/>
+        
+        
+        
+        
+        
+        
+        
+        
+        <option name="EFFECT_TYPE" value="1"/>
+        
+        
+        
+        
+      
+      
+      
+      
+      </value>
+      
+      
+      
+      
+    
+    
+    
+    
+    </option>
+    
+    
+    
+    
+    
+    
+    
+    
+    <option name="ReSharper.ASP_NET_ATTRIBUTE_NAME">
+      
+      
+      
+      
+      
+      
+      
+      
+      <value>
+        
+        
+        
+        
+        
+        
+        
+        
+        <option name="FOREGROUND" value="9ADDB4"/>
+        
+        
+        
+        
+      
+      
+      
+      
+      </value>
+      
+      
+      
+      
+    
+    
+    
+    
+    </option>
+    
+    
+    
+    
+    
+    
+    
+    
+    <option name="ReSharper.ASP_NET_ATTRIBUTE_VALUE">
+      
+      
+      
+      
+      
+      
+      
+      
+      <value>
+        
+        
+        
+        
+        
+        
+        
+        
+        <option name="FOREGROUND" value="E8C071"/>
+        
+        
+        
+        
+      
+      
+      
+      
+      </value>
+      
+      
+      
+      
+    
+    
+    
+    
+    </option>
+    
+    
+    
+    
+    
+    
+    
+    
+    <option name="ReSharper.ASP_NET_BLOCK_TAG">
+      
+      
+      
+      
+      
+      
+      
+      
+      <value>
+        
+        
+        
+        
+        
+        
+        
+        
+        <option name="FOREGROUND" value="9ECFE2"/>
+        
+        
+        
+        
+      
+      
+      
+      
+      </value>
+      
+      
+      
+      
+    
+    
+    
+    
+    </option>
+    
+    
+    
+    
+    
+    
+    
+    
+    <option name="ReSharper.ASP_NET_DIRECTIVE_NAME">
+      
+      
+      
+      
+      
+      
+      
+      
+      <value>
+        
+        
+        
+        
+        
+        
+        
+        
+        <option name="FOREGROUND" value="62CDEE"/>
+        
+        
+        
+        
+      
+      
+      
+      
+      </value>
+      
+      
+      
+      
+    
+    
+    
+    
+    </option>
+    
+    
+    
+    
+    
+    
+    
+    
+    <option name="ReSharper.ASP_NET_RAZOR_CODE_BLOCK">
+      
+      
+      
+      
+      
+      
+      
+      
+      <value/>
+      
+      
+      
+      
+    
+    
+    
+    
+    </option>
+    
+    
+    
+    
+    
+    
+    
+    
+    <option name="ReSharper.ASP_NET_RAZOR_KEYWORD">
+      
+      
+      
+      
+      
+      
+      
+      
+      <value>
+        
+        
+        
+        
+        
+        
+        
+        
+        <option name="FOREGROUND" value="9ECFE2"/>
+        
+        
+        
+        
+      
+      
+      
+      
+      </value>
+      
+      
+      
+      
+    
+    
+    
+    
+    </option>
+    
+    
+    
+    
+    
+    
+    
+    
+    <option name="ReSharper.ASP_NET_RAZOR_TAG_HELPER_ATTRIBUTE">
+      
+      
+      
+      
+      
+      
+      
+      
+      <value>
+        
+        
+        
+        
+        
+        
+        
+        
+        <option name="FOREGROUND" value="9ADDB4"/>
+        
+        
+        
+        
+      
+      
+      
+      
+      </value>
+      
+      
+      
+      
+    
+    
+    
+    
+    </option>
+    
+    
+    
+    
+    
+    
+    
+    
+    <option name="ReSharper.ASP_NET_RAZOR_TAG_HELPER_ELEMENT">
+      
+      
+      
+      
+      
+      
+      
+      
+      <value>
+        
+        
+        
+        
+        
+        
+        
+        
+        <option name="FOREGROUND" value="89BDEF"/>
+        
+        
+        
+        
+      
+      
+      
+      
+      </value>
+      
+      
+      
+      
+    
+    
+    
+    
+    </option>
+    
+    
+    
+    
+    
+    
+    
+    
+    <option name="ReSharper.ASP_NET_ROUTE_TEMPLATE_TOKEN_SUBSTITUTION">
+      
+      
+      
+      
+      
+      
+      
+      
+      <value>
+        
+        
+        
+        
+        
+        
+        
+        
+        <option name="FOREGROUND" value="70D3E8"/>
+        
+        
+        
+        
+        
+        
+        
+        
+        <option name="FONT_TYPE" value="1"/>
+        
+        
+        
+        
+      
+      
+      
+      
+      </value>
+      
+      
+      
+      
+    
+    
+    
+    
+    </option>
+    
+    
+    
+    
+    
+    
+    
+    
+    <option name="ReSharper.ASP_NET_RUNAT_ATTRIBUTE">
+      
+      
+      
+      
+      
+      
+      
+      
+      <value>
+        
+        
+        
+        
+        
+        
+        
+        
+        <option name="EFFECT_COLOR" value="DEB887"/>
+        
+        
+        
+        
+      
+      
+      
+      
+      </value>
+      
+      
+      
+      
+    
+    
+    
+    
+    </option>
+    
+    
+    
+    
+    
+    
+    
+    
+    <option name="ReSharper.CONTROL_FLOW_KEYWORD">
+      
+      
+      
+      
+      
+      
+      
+      
+      <value>
+        
+        
+        
+        
+        
+        
+        
+        
+        <option name="FOREGROUND" value="91D0BD"/>
+        
+        
+        
+        
+      
+      
+      
+      
+      </value>
+      
+      
+      
+      
+    
+    
+    
+    
+    </option>
+    
+    
+    
+    
+    
+    
+    
+    
+    <option name="ReSharper.CONTROL_TRANSFER_KEYWORD">
+      
+      
+      
+      
+      
+      
+      
+      
+      <value>
+        
+        
+        
+        
+        
+        
+        
+        
+        <option name="FOREGROUND" value="75C6CA"/>
+        
+        
+        
+        
+      
+      
+      
+      
+      </value>
+      
+      
+      
+      
+    
+    
+    
+    
+    </option>
+    
+    
+    
+    
+    
+    
+    
+    
+    <option name="ReSharper.CPP_CLASS_FIELD_IDENTIFIER">
+      
+      
+      
+      
+      
+      
+      
+      
+      <value>
+        
+        
+        
+        
+        
+        
+        
+        
+        <option name="FOREGROUND" value="82D5B2"/>
+        
+        
+        
+        
+      
+      
+      
+      
+      </value>
+      
+      
+      
+      
+    
+    
+    
+    
+    </option>
+    
+    
+    
+    
+    
+    
+    
+    
+    <option name="ReSharper.CPP_CLASS_IDENTIFIER">
+      
+      
+      
+      
+      
+      
+      
+      
+      <value>
+        
+        
+        
+        
+        
+        
+        
+        
+        <option name="FOREGROUND" value="8EBEF4"/>
+        
+        
+        
+        
+      
+      
+      
+      
+      </value>
+      
+      
+      
+      
+    
+    
+    
+    
+    </option>
+    
+    
+    
+    
+    
+    
+    
+    
+    <option name="ReSharper.CPP_DEPENDENT_NAME_IDENTIFIER">
+      
+      
+      
+      
+      
+      
+      
+      
+      <value>
+        
+        
+        
+        
+        
+        
+        
+        
+        <option name="FOREGROUND" value="9ECFE2"/>
+        
+        
+        
+        
+      
+      
+      
+      
+      </value>
+      
+      
+      
+      
+    
+    
+    
+    
+    </option>
+    
+    
+    
+    
+    
+    
+    
+    
+    <option name="ReSharper.CPP_ENUM_IDENTIFIER">
+      
+      
+      
+      
+      
+      
+      
+      
+      <value>
+        
+        
+        
+        
+        
+        
+        
+        
+        <option name="FOREGROUND" value="86C8DC"/>
+        
+        
+        
+        
+      
+      
+      
+      
+      </value>
+      
+      
+      
+      
+    
+    
+    
+    
+    </option>
+    
+    
+    
+    
+    
+    
+    
+    
+    <option name="ReSharper.CPP_GLOBAL_FUNCTION_IDENTIFIER">
+      
+      
+      
+      
+      
+      
+      
+      
+      <value>
+        
+        
+        
+        
+        
+        
+        
+        
+        <option name="FOREGROUND" value="61D5BC"/>
+        
+        
+        
+        
+      
+      
+      
+      
+      </value>
+      
+      
+      
+      
+    
+    
+    
+    
+    </option>
+    
+    
+    
+    
+    
+    
+    
+    
+    <option name="ReSharper.CPP_GLOBAL_VARIABLE_IDENTIFIER">
+      
+      
+      
+      
+      
+      
+      
+      
+      <value>
+        
+        
+        
+        
+        
+        
+        
+        
+        <option name="FOREGROUND" value="C2D4DC"/>
+        
+        
+        
+        
+      
+      
+      
+      
+      </value>
+      
+      
+      
+      
+    
+    
+    
+    
+    </option>
+    
+    
+    
+    
+    
+    
+    
+    
+    <option name="ReSharper.CPP_LOCAL_TYPEDEF_IDENTIFIER">
+      
+      
+      
+      
+      
+      
+      
+      
+      <value>
+        
+        
+        
+        
+        
+        
+        
+        
+        <option name="FOREGROUND" value="8EBEF4"/>
+        
+        
+        
+        
+      
+      
+      
+      
+      </value>
+      
+      
+      
+      
+    
+    
+    
+    
+    </option>
+    
+    
+    
+    
+    
+    
+    
+    
+    <option name="ReSharper.CPP_OVERLOADED_OPERATOR_IDENTIFIER">
+      
+      
+      
+      
+      
+      
+      
+      
+      <value>
+        
+        
+        
+        
+        
+        
+        
+        
+        <option name="FOREGROUND" value="8EBEF4"/>
+        
+        
+        
+        
+      
+      
+      
+      
+      </value>
+      
+      
+      
+      
+    
+    
+    
+    
+    </option>
+    
+    
+    
+    
+    
+    
+    
+    
+    <option name="ReSharper.CPP_STRUCT_FIELD_IDENTIFIER">
+      
+      
+      
+      
+      
+      
+      
+      
+      <value>
+        
+        
+        
+        
+        
+        
+        
+        
+        <option name="FOREGROUND" value="82D5B2"/>
+        
+        
+        
+        
+      
+      
+      
+      
+      </value>
+      
+      
+      
+      
+    
+    
+    
+    
+    </option>
+    
+    
+    
+    
+    
+    
+    
+    
+    <option name="ReSharper.CPP_STRUCT_IDENTIFIER">
+      
+      
+      
+      
+      
+      
+      
+      
+      <value>
+        
+        
+        
+        
+        
+        
+        
+        
+        <option name="FOREGROUND" value="8EBEF4"/>
+        
+        
+        
+        
+      
+      
+      
+      
+      </value>
+      
+      
+      
+      
+    
+    
+    
+    
+    </option>
+    
+    
+    
+    
+    
+    
+    
+    
+    <option name="ReSharper.CPP_TEMPLATE_PARAMETER_IDENTIFIER">
+      
+      
+      
+      
+      
+      
+      
+      
+      <value>
+        
+        
+        
+        
+        
+        
+        
+        
+        <option name="FOREGROUND" value="9CC9E6"/>
+        
+        
+        
+        
+      
+      
+      
+      
+      </value>
+      
+      
+      
+      
+    
+    
+    
+    
+    </option>
+    
+    
+    
+    
+    
+    
+    
+    
+    <option name="ReSharper.CPP_TYPEDEF_IDENTIFIER">
+      
+      
+      
+      
+      
+      
+      
+      
+      <value>
+        
+        
+        
+        
+        
+        
+        
+        
+        <option name="FOREGROUND" value="8EBEF4"/>
+        
+        
+        
+        
+      
+      
+      
+      
+      </value>
+      
+      
+      
+      
+    
+    
+    
+    
+    </option>
+    
+    
+    
+    
+    
+    
+    
+    
+    <option name="ReSharper.CPP_UNION_IDENTIFIER">
+      
+      
+      
+      
+      
+      
+      
+      
+      <value>
+        
+        
+        
+        
+        
+        
+        
+        
+        <option name="FOREGROUND" value="8EBEF4"/>
+        
+        
+        
+        
+      
+      
+      
+      
+      </value>
+      
+      
+      
+      
+    
+    
+    
+    
+    </option>
+    
+    
+    
+    
+    
+    
+    
+    
+    <option name="ReSharper.CPP_UNION_MEMBER_IDENTIFIER">
+      
+      
+      
+      
+      
+      
+      
+      
+      <value>
+        
+        
+        
+        
+        
+        
+        
+        
+        <option name="FOREGROUND" value="82D5B2"/>
+        
+        
+        
+        
+      
+      
+      
+      
+      </value>
+      
+      
+      
+      
+    
+    
+    
+    
+    </option>
+    
+    
+    
+    
+    
+    
+    
+    
+    <option name="ReSharper.CSHARP_ACCESSOR_IDENTIFIER">
+      
+      
+      
+      
+      
+      
+      
+      
+      <value>
+        
+        
+        
+        
+        
+        
+        
+        
+        <option name="FOREGROUND" value="83B7C7"/>
+        
+        
+        
+        
+      
+      
+      
+      
+      </value>
+      
+      
+      
+      
+    
+    
+    
+    
+    </option>
+    
+    
+    
+    
+    
+    
+    
+    
+    <option name="ReSharper.CSHARP_EXTENSION_METHOD_IDENTIFIER">
+      
+      
+      
+      
+      
+      
+      
+      
+      <value>
+        
+        
+        
+        
+        
+        
+        
+        
+        <option name="FOREGROUND" value="72CED0"/>
+        
+        
+        
+        
+      
+      
+      
+      
+      </value>
+      
+      
+      
+      
+    
+    
+    
+    
+    </option>
+    
+    
+    
+    
+    
+    
+    
+    
+    <option name="ReSharper.C_PREPROCESSOR_INACTIVE_BRANCH_V2">
+      
+      
+      
+      
+      
+      
+      
+      
+      <value>
+        
+        
+        
+        
+        
+        
+        
+        
+        <option name="EFFECT_COLOR" value="FF00FF"/>
+        
+        
+        
+        
+        
+        
+        
+        
+        <option name="EFFECT_TYPE" value="-1"/>
+        
+        
+        
+        
+      
+      
+      
+      
+      </value>
+      
+      
+      
+      
+    
+    
+    
+    
+    </option>
+    
+    
+    
+    
+    
+    
+    
+    
+    <option name="ReSharper.ENUM_IDENTIFIER">
+      
+      
+      
+      
+      
+      
+      
+      
+      <value>
+        
+        
+        
+        
+        
+        
+        
+        
+        <option name="FOREGROUND" value="86C8DC"/>
+        
+        
+        
+        
+      
+      
+      
+      
+      </value>
+      
+      
+      
+      
+    
+    
+    
+    
+    </option>
+    
+    
+    
+    
+    
+    
+    
+    
+    <option name="ReSharper.IL_CODE_LABEL">
+      
+      
+      
+      
+      
+      
+      
+      
+      <value>
+        
+        
+        
+        
+        
+        
+        
+        
+        <option name="FOREGROUND" value="899FA9"/>
+        
+        
+        
+        
+        
+        
+        
+        
+        <option name="FONT_TYPE" value="1"/>
+        
+        
+        
+        
+      
+      
+      
+      
+      </value>
+      
+      
+      
+      
+    
+    
+    
+    
+    </option>
+    
+    
+    
+    
+    
+    
+    
+    
+    <option name="ReSharper.IL_COMMENT">
+      
+      
+      
+      
+      
+      
+      
+      
+      <value>
+        
+        
+        
+        
+        
+        
+        
+        
+        <option name="FOREGROUND" value="A29986"/>
+        
+        
+        
+        
+      
+      
+      
+      
+      </value>
+      
+      
+      
+      
+    
+    
+    
+    
+    </option>
+    
+    
+    
+    
+    
+    
+    
+    
+    <option name="ReSharper.IL_CONSTANT_LITERAL">
+      
+      
+      
+      
+      
+      
+      
+      
+      <value>
+        
+        
+        
+        
+        
+        
+        
+        
+        <option name="FOREGROUND" value="DCC986"/>
+        
+        
+        
+        
+        
+        
+        
+        
+        <option name="FONT_TYPE" value="1"/>
+        
+        
+        
+        
+      
+      
+      
+      
+      </value>
+      
+      
+      
+      
+    
+    
+    
+    
+    </option>
+    
+    
+    
+    
+    
+    
+    
+    
+    <option name="ReSharper.IL_KEYWORD">
+      
+      
+      
+      
+      
+      
+      
+      
+      <value>
+        
+        
+        
+        
+        
+        
+        
+        
+        <option name="FOREGROUND" value="72B8D3"/>
+        
+        
+        
+        
+      
+      
+      
+      
+      </value>
+      
+      
+      
+      
+    
+    
+    
+    
+    </option>
+    
+    
+    
+    
+    
+    
+    
+    
+    <option name="ReSharper.IL_STRING_LITERAL">
+      
+      
+      
+      
+      
+      
+      
+      
+      <value>
+        
+        
+        
+        
+        
+        
+        
+        
+        <option name="FOREGROUND" value="E8C071"/>
+        
+        
+        
+        
+        
+        
+        
+        
+        <option name="FONT_TYPE" value="1"/>
+        
+        
+        
+        
+      
+      
+      
+      
+      </value>
+      
+      
+      
+      
+    
+    
+    
+    
+    </option>
+    
+    
+    
+    
+    
+    
+    
+    
+    <option name="ReSharper.JS_BLOCK_LOCAL_CONSTANT_IDENTIFIER">
+      
+      
+      
+      
+      
+      
+      
+      
+      <value>
+        
+        
+        
+        
+        
+        
+        
+        
+        <option name="FOREGROUND" value="B0DD9D"/>
+        
+        
+        
+        
+        
+        
+        
+        
+        <option name="FONT_TYPE" value="1"/>
+        
+        
+        
+        
+      
+      
+      
+      
+      </value>
+      
+      
+      
+      
+    
+    
+    
+    
+    </option>
+    
+    
+    
+    
+    
+    
+    
+    
+    <option name="ReSharper.JS_XML_DOCUMENTATION_COMMENT">
+      
+      
+      
+      
+      
+      
+      
+      
+      <value>
+        
+        
+        
+        
+        
+        
+        
+        
+        <option name="FOREGROUND" value="899FA9"/>
+        
+        
+        
+        
+      
+      
+      
+      
+      </value>
+      
+      
+      
+      
+    
+    
+    
+    
+    </option>
+    
+    
+    
+    
+    
+    
+    
+    
+    <option name="ReSharper.LATE_BOUND_IDENTIFIER">
+      
+      
+      
+      
+      
+      
+      
+      
+      <value>
+        
+        
+        
+        
+        
+        
+        
+        
+        <option name="FOREGROUND" value="C2D4DC"/>
+        
+        
+        
+        
+      
+      
+      
+      
+      </value>
+      
+      
+      
+      
+    
+    
+    
+    
+    </option>
+    
+    
+    
+    
+    
+    
+    
+    
+    <option name="ReSharper.NAMESPACE_IDENTIFIER">
+      
+      
+      
+      
+      
+      
+      
+      
+      <value>
+        
+        
+        
+        
+        
+        
+        
+        
+        <option name="FOREGROUND" value="93BFD8"/>
+        
+        
+        
+        
+      
+      
+      
+      
+      </value>
+      
+      
+      
+      
+    
+    
+    
+    
+    </option>
+    
+    
+    
+    
+    
+    
+    
+    
+    <option name="ReSharper.ST_HYPERLINK">
+      
+      
+      
+      
+      
+      
+      
+      
+      <value>
+        
+        
+        
+        
+        
+        
+        
+        
+        <option name="EFFECT_COLOR" value="FF"/>
+        
+        
+        
+        
+        
+        
+        
+        
+        <option name="EFFECT_TYPE" value="1"/>
+        
+        
+        
+        
+      
+      
+      
+      
+      </value>
+      
+      
+      
+      
+    
+    
+    
+    
+    </option>
+    
+    
+    
+    
+    
+    
+    
+    
+    <option name="ReSharper.ST_PATH">
+      
+      
+      
+      
+      
+      
+      
+      
+      <value>
+        
+        
+        
+        
+        
+        
+        
+        
+        <option name="FOREGROUND" value="82CFF0"/>
+        
+        
+        
+        
+      
+      
+      
+      
+      </value>
+      
+      
+      
+      
+    
+    
+    
+    
+    </option>
+    
+    
+    
+    
+    
+    
+    
+    
+    <option name="SEARCH_RESULT_ATTRIBUTES">
+      
+      
+      
+      
+      
+      
+      
+      
+      <value>
+        
+        
+        
+        
+        
+        
+        
+        
+        <option name="BACKGROUND" value="653305"/>
+        
+        
+        
+        
+        
+        
+        
+        
+        <option name="ERROR_STRIPE_COLOR" value="5FA2B2"/>
+        
+        
+        
+        
+      
+      
+      
+      
+      </value>
+      
+      
+      
+      
+    
+    
+    
+    
+    </option>
+    
+    
+    
+    
+    
+    
+    
+    
+    <option name="SUGGESTION">
+      
+      
+      
+      
+      
+      
+      
+      
+      <value>
+        
+        
+        
+        
+        
+        
+        
+        
+        <option name="EFFECT_COLOR" value="FF00"/>
+        
+        
+        
+        
+        
+        
+        
+        
+        <option name="ERROR_STRIPE_COLOR" value="A760A"/>
+        
+        
+        
+        
+        
+        
+        
+        
+        <option name="EFFECT_TYPE" value="2"/>
+        
+        
+        
+        
+      
+      
+      
+      
+      </value>
+      
+      
+      
+      
+    
+    
+    
+    
+    </option>
+    
+    
+    
+    
+    
+    
+    
+    
+    <option name="TEMPLATE_VARIABLE_ATTRIBUTES">
+      
+      
+      
+      
+      
+      
+      
+      
+      <value/>
+      
+      
+      
+      
+    
+    
+    
+    
+    </option>
+    
+    
+    
+    
+    
+    
+    
+    
+    <option name="TEXT">
+      
+      
+      
+      
+      
+      
+      
+      
+      <value>
+        
+        
+        
+        
+        
+        
+        
+        
+        <option name="FOREGROUND" value="E4EFF3"/>
+        
+        
+        
+        
+        
+        
+        
+        
+        <option name="BACKGROUND" value="24313A"/>
+        
+        
+        
+        
+      
+      
+      
+      
+      </value>
+      
+      
+      
+      
+    
+    
+    
+    
+    </option>
+    
+    
+    
+    
+    
+    
+    
+    
+    <option name="TEXT_SEARCH_RESULT_ATTRIBUTES">
+      
+      
+      
+      
+      
+      
+      
+      
+      <value>
+        
+        
+        
+        
+        
+        
+        
+        
+        <option name="BACKGROUND" value="653305"/>
+        
+        
+        
+        
+        
+        
+        
+        
+        <option name="ERROR_STRIPE_COLOR" value="B4B7B9"/>
+        
+        
+        
+        
+      
+      
+      
+      
+      </value>
+      
+      
+      
+      
+    
+    
+    
+    
+    </option>
+    
+    
+    
+    
+    
+    
+    
+    
+    <option name="TODO_DEFAULT_ATTRIBUTES">
+      
+      
+      
+      
+      
+      
+      
+      
+      <value>
+        
+        
+        
+        
+        
+        
+        
+        
+        <option name="FOREGROUND" value="82CFF0"/>
+        
+        
+        
+        
+        
+        
+        
+        
+        <option name="FONT_TYPE" value="1"/>
+        
+        
+        
+        
+        
+        
+        
+        
+        <option name="ERROR_STRIPE_COLOR" value="D8BD78"/>
+        
+        
+        
+        
+      
+      
+      
+      
+      </value>
+      
+      
+      
+      
+    
+    
+    
+    
+    </option>
+    
+    
+    
+    
+    
+    
+    
+    
+    <option name="UNMATCHED_BRACE_ATTRIBUTES">
+      
+      
+      
+      
+      
+      
+      
+      
+      <value>
+        
+        
+        
+        
+        
+        
+        
+        
+        <option name="BACKGROUND" value="472F33"/>
+        
+        
+        
+        
+      
+        
+        
+        
+        <option name="FOREGROUND" value="DC8288"/>
+        
+        
+        
+      
+      
+      
+      </value>
+      
+      
+      
+      
+    
+    
+    
+    
+    </option>
+    
+    
+    
+    
+    
+    
+    
+    
+    <option name="VELOCITY_KEYWORD" baseAttributes=""/>
+    
+    
+    
+    
+    
+    
+    
+    
+    <option name="WARNING_ATTRIBUTES">
+      
+      
+      
+      
+      
+      
+      
+      
+      <value>
+        
+        
+        
+        
+        
+        
+        
+        
+        <option name="EFFECT_COLOR" value="FFB700"/>
+        
+        
+        
+        
+        
+        
+        
+        
+        <option name="ERROR_STRIPE_COLOR" value="FFB700"/>
+        
+        
+        
+        
+        
+        
+        
+        
+        <option name="EFFECT_TYPE" value="2"/>
+        
+        
+        
+        
+      
+      
+      
+      
+      </value>
+      
+      
+      
+      
+    
+    
+    
+    
+    </option>
+    
+    
+    
+    
+    
+    
+    
+    
+    <option name="WRITE_IDENTIFIER_UNDER_CARET_ATTRIBUTES">
+      
+      
+      
+      
+      
+      
+      
+      
+      <value>
+        
+        
+        
+        
+        
+        
+        
+        
+        <option name="BACKGROUND" value="324B56"/>
+        
+        
+        
+        
+        
+        
+        
+        
+        <option name="ERROR_STRIPE_COLOR" value="71DAD6"/>
+        
+        
+        
+        
+      
+      
+      
+      
+      </value>
+      
+      
+      
+      
+    
+    
+    
+    
+    </option>
+    
+    
+    
+    
+    
+    
+    
+    
+    <option name="WRITE_SEARCH_RESULT_ATTRIBUTES">
+      
+      
+      
+      
+      
+      
+      
+      
+      <value>
+        
+        
+        
+        
+        
+        
+        
+        
+        <option name="BACKGROUND" value="800000"/>
+        
+        
+        
+        
+        
+        
+        
+        
+        <option name="ERROR_STRIPE_COLOR" value="A96ADD"/>
+        
+        
+        
+        
+      
+      
+      
+      
+      </value>
+      
+      
+      
+      
+    
+    
+    
+    
+    </option>
+    
+    
+    
+    
+    
+    
+    
+    
+    <option name="WRONG_REFERENCES_ATTRIBUTES">
+      
+      
+      
+      
+      
+      
+      
+      
+      <value>
+        
+        
+        
+        
+        
+        
+        
+        
+        <option name="FOREGROUND" value="DC8288"/>
+        
+        
+        
+        
+        
+        
+        
+        
+        <option name="ERROR_STRIPE_COLOR" value="FF0000"/>
+        
+        
+        
+        
+      
+      
+      
+      
+      </value>
+      
+      
+      
+      
+    
+    
+    
+    
+    </option>
+    
+    
+    
+    
+    
+    
+    
+    
+    <option name="XML_ATTRIBUTE_NAME">
+      
+      
+      
+      
+      
+      
+      
+      
+      <value>
+        
+        
+        
+        
+        
+        
+        
+        
+        <option name="FOREGROUND" value="9CC9E6"/>
+        
+        
+        
+        
+      
+      
+      
+      
+      </value>
+      
+      
+      
+      
+    
+    
+    
+    
+    </option>
+    
+    
+    
+    
+    
+    
+    
+    
+    <option name="XML_ATTRIBUTE_VALUE">
+      
+      
+      
+      
+      
+      
+      
+      
+      <value>
+        
+        
+        
+        
+        
+        
+        
+        
+        <option name="FOREGROUND" value="D7BE90"/>
+        
+        
+        
+        
+      
+      
+      
+      
+      </value>
+      
+      
+      
+      
+    
+    
+    
+    
+    </option>
+    
+    
+    
+    
+    
+    
+    
+    
+    <option name="XML_CUSTOM_TAG_NAME">
+      
+      
+      
+      
+      
+      
+      
+      
+      <value>
+        
+        
+        
+        
+        
+        
+        
+        
+        <option name="FOREGROUND" value="8EBEF4"/>
+        
+        
+        
+        
+      
+      
+      
+      
+      </value>
+      
+      
+      
+      
+    
+    
+    
+    
+    </option>
+    
+    
+    
+    
+    
+    
+    
+    
+    <option name="XML_ENTITY_REFERENCE">
+      
+      
+      
+      
+      
+      
+      
+      
+      <value>
+        
+        
+        
+        
+        
+        
+        
+        
+        <option name="FOREGROUND" value="9CC9E6"/>
+        
+        
+        
+        
+      
+      
+      
+      
+      </value>
+      
+      
+      
+      
+    
+    
+    
+    
+    </option>
+    
+    
+    
+    
+    
+    
+    
+    
+    <option name="XML_PROLOGUE">
+      
+      
+      
+      
+      
+      
+      
+      
+      <value>
+        
+        
+        
+        
+        
+        
+        
+        
+        <option name="FOREGROUND" value="8197A2"/>
+        
+        
+        
+        
+      
+      
+      
+      
+      </value>
+      
+      
+      
+      
+    
+    
+    
+    
+    </option>
+    
+    
+    
+    
+    
+    
+    
+    
+    <option name="XML_TAG">
+      
+      
+      
+      
+      
+      
+      
+      
+      <value>
+        
+        
+        
+        
+        
+        
+        
+        
+        <option name="FOREGROUND" value="8197A2"/>
+        
+        
+        
+        
+      
+      
+      
+      
+      </value>
+      
+      
+      
+      
+    
+    
+    
+    
+    </option>
+    
+    
+    
+    
+    
+    
+    
+    
+    <option name="XML_TAG_DATA" baseAttributes="TEXT"/>
+    
+    
+    
+    
+    
+    
+    
+    
+    <option name="XML_TAG_NAME">
+      
+      
+      
+      
+      
+      
+      
+      
+      <value>
+        
+        
+        
+        
+        
+        
+        
+        
+        <option name="FOREGROUND" value="89BDEF"/>
+        
+        
+        
+        
+      
+      
+      
+      
+      </value>
+      
+      
+      
+      
+    
+    
+    
+    
+    </option>
+    
+    
+    
+    
+    
+    
+    
+    
+    <option name="XPATH.KEYWORD" baseAttributes="DEFAULT_KEYWORD"/>
+    
+    
+    
+    
+  
+    
+    
+    
+    <option name="DEFAULT_BRACES">
+      
+      
+      
+      
+      
+      
+      <value>
+        
+        
+        
+        
+        
+        
+        <option name="FOREGROUND" value="7BE49C"/>
+        
+        
+        
+      
+      
+      
+      </value>
+      
+      
+      
+    
+    
+    
+    </option>
+    
+    
+    
+    
+    
+    
+    <option name="DEFAULT_PARENTHS">
+      
+      
+      
+      
+      
+      
+      <value>
+        
+        
+        
+        
+        
+        
+        <option name="FOREGROUND" value="76C1F0"/>
+        
+        
+        
+      
+      
+      
+      </value>
+      
+      
+      
+    
+    
+    
+    </option>
+    
+    
+    
+    
+    
+    
+    <option name="DEFAULT_BRACKETS">
+      
+      
+      
+      
+      
+      
+      <value>
+        
+        
+        
+        
+        
+        
+        <option name="FOREGROUND" value="60D3DE"/>
+        
+        
+        
+      
+      
+      
+      </value>
+      
+      
+      
+    
+    
+    
+    </option>
+    
+    
+    
+    
+    
+    
+    <option name="DEFAULT_OPERATION_SIGN">
+      
+      
+      
+      
+      
+      
+      <value>
+        
+        
+        
+        
+        
+        
+        <option name="FOREGROUND" value="C4D6DD"/>
+        
+        
+        
+      
+      
+      
+      </value>
+      
+      
+      
+    
+    
+    
+    </option>
+    
+    
+    
+    
+    
+    
+    <option name="DEFAULT_DOT">
+      
+      
+      
+      
+      
+      
+      <value>
+        
+        
+        
+        
+        
+        
+        <option name="FOREGROUND" value="A9BAC3"/>
+        
+        
+        
+      
+      
+      
+      </value>
+      
+      
+      
+    
+    
+    
+    </option>
+    
+    
+    
+  
+  
+  
+    <option name="ReSharper.BRACE_OUTLINE">
+      <value>
+        <option name="EFFECT_COLOR" value="71DAD6"/>
+      </value>
+    </option>
+    <option name="TIDEGLASS.CSHARP.KEYWORD_CONSTRUCTION">
+      <value>
+        <option name="FOREGROUND" value="7BC8B5"/>
+      </value>
+    </option>
+    <option name="TIDEGLASS.CSHARP.KEYWORD_PATTERN">
+      <value>
+        <option name="FOREGROUND" value="A2CFD2"/>
+      </value>
+    </option>
+    <option name="TIDEGLASS.CSHARP.KEYWORD_ASYNC">
+      <value>
+        <option name="FOREGROUND" value="6ECBC2"/>
+      </value>
+    </option>
+  </attributes>
+  
+  
+  
+  
+
+
+
+
+</scheme>

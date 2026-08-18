@@ -1,0 +1,21 @@
+{
+  "version": "1.0.0",
+  "description": "Dark UI theme and editor color scheme for IntelliJ-based IDEs.",
+  "license": "MIT",
+  "minimum_platform_branch": "262",
+  "tested_primary_ide": "JetBrains Rider 2026.2",
+  "module_dependencies": [
+    "com.intellij.modules.platform"
+  ],
+  "screenshots": [
+    "csharp-editor.png",
+    "markdown.png",
+    "json.png",
+    "rider-ui.png"
+  ],
+  "privacy": {
+    "telemetry": false,
+    "analytics": false,
+    "network_requests": false
+  }
+}

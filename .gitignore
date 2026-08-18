@@ -1,0 +1,43 @@
+# Gradle
+.gradle/
+build/
+out/
+
+# Local build helper downloads
+.tools/
+
+# IntelliJ-based IDE project files
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Java
+*.class
+hs_err_pid*
+replay_pid*
+
+# OS / filesystem
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editors
+.vscode/
+*.swp
+*.swo
+*~
+
+# Local environment / secrets
+.env
+.env.*
+!.env.example
+local.properties
+
+# Signing / publishing secrets
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.pem
+*.key
