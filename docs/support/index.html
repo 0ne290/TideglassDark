@@ -1,0 +1,370 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#1F2B33">
+  <meta name="color-scheme" content="dark">
+  <title>Support Tideglass Dark</title>
+  <meta name="description" content="Support Tideglass Dark with an optional USDT donation on the TRON (TRC20) network.">
+  <style>
+    :root {
+      --bg: #10171f;
+      --surface: #17212a;
+      --surface-2: #1f2b33;
+      --surface-3: #24313a;
+      --border: #40545f;
+      --border-soft: #354852;
+      --text: #dce7ed;
+      --text-strong: #e9f2f6;
+      --muted: #91a6b0;
+      --cyan: #71dad6;
+      --sky: #82cff0;
+      --mint: #7be49c;
+      --jade: #82d5b2;
+      --warm: #dcc986;
+      --warn: #d8bd78;
+      --danger: #dc8288;
+      --shadow: 0 24px 70px rgba(0, 0, 0, .36);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html, body {
+      margin: 0;
+      min-height: 100%;
+      background:
+        radial-gradient(1100px 700px at 20% -10%, rgba(113, 218, 214, .09), transparent 60%),
+        radial-gradient(900px 600px at 105% 10%, rgba(130, 207, 240, .07), transparent 62%),
+        var(--bg);
+      color: var(--text);
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+
+    body {
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      padding: 28px 18px;
+    }
+
+    .shell {
+      width: min(720px, 100%);
+    }
+
+    .card {
+      background: linear-gradient(180deg, rgba(36, 49, 58, .97), rgba(23, 33, 42, .98));
+      border: 1px solid rgba(113, 218, 214, .17);
+      border-radius: 24px;
+      box-shadow: var(--shadow);
+      overflow: hidden;
+    }
+
+    .topline {
+      height: 4px;
+      background: linear-gradient(90deg, var(--sky), var(--cyan), var(--mint));
+    }
+
+    .content {
+      padding: 34px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 22px;
+    }
+
+    .logo {
+      width: 48px;
+      height: 48px;
+      border-radius: 14px;
+      border: 1px solid rgba(130, 207, 240, .75);
+      background: var(--surface-3);
+      display: grid;
+      place-items: center;
+      flex: none;
+    }
+
+    .logo svg {
+      width: 34px;
+      height: 34px;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(25px, 4vw, 34px);
+      letter-spacing: -0.03em;
+      color: var(--text-strong);
+    }
+
+    .subtitle {
+      margin: 4px 0 0;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .intro {
+      margin: 0 0 26px;
+      color: #bfd0d8;
+      line-height: 1.65;
+      font-size: 15px;
+    }
+
+    .donation {
+      display: grid;
+      grid-template-columns: 210px 1fr;
+      gap: 24px;
+      align-items: center;
+      padding: 22px;
+      background: rgba(16, 23, 31, .52);
+      border: 1px solid var(--border-soft);
+      border-radius: 18px;
+    }
+
+    .qr-wrap {
+      background: white;
+      border-radius: 14px;
+      padding: 12px;
+      width: 210px;
+      height: 210px;
+      display: grid;
+      place-items: center;
+    }
+
+    .qr-wrap img {
+      width: 100%;
+      height: 100%;
+      image-rendering: pixelated;
+    }
+
+    .eyebrow {
+      color: var(--cyan);
+      text-transform: uppercase;
+      letter-spacing: .12em;
+      font-size: 11px;
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+
+    .asset {
+      color: var(--text-strong);
+      font-size: 22px;
+      font-weight: 700;
+      margin-bottom: 4px;
+    }
+
+    .network {
+      color: var(--mint);
+      font-size: 14px;
+      margin-bottom: 16px;
+    }
+
+    .address {
+      display: block;
+      width: 100%;
+      overflow-wrap: anywhere;
+      padding: 13px 14px;
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      color: var(--warm);
+      font: 13px/1.55 "JetBrains Mono", "SFMono-Regular", Consolas, monospace;
+      user-select: all;
+      margin-bottom: 12px;
+    }
+
+    .actions {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    button {
+      appearance: none;
+      border: 1px solid rgba(113, 218, 214, .7);
+      background: #315a64;
+      color: var(--text-strong);
+      border-radius: 10px;
+      padding: 10px 14px;
+      font-weight: 650;
+      cursor: pointer;
+      transition: background .12s ease, border-color .12s ease, transform .08s ease;
+    }
+
+    button:hover {
+      background: #386874;
+      border-color: var(--cyan);
+    }
+
+    button:active {
+      transform: translateY(1px);
+    }
+
+    .copied {
+      display: inline-flex;
+      align-items: center;
+      min-height: 38px;
+      color: var(--mint);
+      font-size: 13px;
+      opacity: 0;
+      transition: opacity .15s ease;
+    }
+
+    .copied.visible {
+      opacity: 1;
+    }
+
+    .warning {
+      margin-top: 18px;
+      padding: 14px 16px;
+      border: 1px solid rgba(216, 189, 120, .3);
+      background: rgba(216, 189, 120, .06);
+      border-radius: 13px;
+      color: #d7c99d;
+      font-size: 13px;
+      line-height: 1.55;
+    }
+
+    .warning strong {
+      color: var(--warn);
+    }
+
+    .footer {
+      padding: 18px 34px 24px;
+      border-top: 1px solid rgba(64, 84, 95, .65);
+      color: var(--muted);
+      font-size: 12px;
+      line-height: 1.6;
+    }
+
+    .footer a {
+      color: var(--sky);
+      text-decoration: none;
+    }
+
+    .footer a:hover {
+      text-decoration: underline;
+    }
+
+    @media (max-width: 640px) {
+      .content {
+        padding: 24px 20px;
+      }
+
+      .donation {
+        grid-template-columns: 1fr;
+      }
+
+      .qr-wrap {
+        width: min(230px, 100%);
+        height: auto;
+        aspect-ratio: 1;
+        margin: 0 auto;
+      }
+
+      .footer {
+        padding: 16px 20px 22px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="shell">
+    <section class="card" aria-labelledby="page-title">
+      <div class="topline"></div>
+
+      <div class="content">
+        <div class="brand">
+          <div class="logo" aria-hidden="true">
+            <svg viewBox="0 0 40 40" fill="none">
+              <path d="M5 13.8C9 10.2 13.3 10.2 17.2 13.8C21.2 17.4 25.5 17.4 35 11.8"
+                    stroke="#76C1F0" stroke-width="2.4" stroke-linecap="round"/>
+              <path d="M5 21.4C9.1 17.9 13.2 17.9 17.3 21.4C21.4 24.9 25.6 24.9 35 19.3"
+                    stroke="#7BE49C" stroke-width="2.4" stroke-linecap="round"/>
+              <path d="M8 29C11.4 26.2 14.8 26.2 18 29C21.2 31.8 24.5 31.8 31.8 27.8"
+                    stroke="#60D3DE" stroke-width="2.2" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <div>
+            <h1 id="page-title">Support Tideglass Dark</h1>
+            <p class="subtitle">Optional support for continued development.</p>
+          </div>
+        </div>
+
+        <p class="intro">
+          Tideglass Dark is free and open source. If the theme makes your IDE a nicer place
+          to spend the day, you can optionally support its development with USDT on TRON.
+        </p>
+
+        <div class="donation">
+          <div class="qr-wrap">
+            <img src="usdt-trc20-qr.png" alt="QR code for the Tideglass Dark USDT TRC20 donation address">
+          </div>
+
+          <div>
+            <div class="eyebrow">Donation address</div>
+            <div class="asset">USDT</div>
+            <div class="network">TRON network · TRC20</div>
+
+            <code class="address" id="wallet-address">THaKn4VPUaB8ntKjXkMrpj4NjESx8s45tg</code>
+
+            <div class="actions">
+              <button type="button" id="copy-button">Copy address</button>
+              <span class="copied" id="copied-status" role="status" aria-live="polite">Copied</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="warning">
+          <strong>Use TRON (TRC20) only.</strong>
+          Verify the network and the full address in your wallet before sending.
+          Funds sent through an incompatible network may be lost.
+        </div>
+      </div>
+
+      <div class="footer">
+        Donations are entirely optional and do not unlock features or affect support.
+        Tideglass Dark does not process payments or collect wallet information.
+      </div>
+    </section>
+  </main>
+
+  <script>
+    (() => {
+      const address = "THaKn4VPUaB8ntKjXkMrpj4NjESx8s45tg";
+      const button = document.getElementById('copy-button');
+      const status = document.getElementById('copied-status');
+
+      async function copyAddress() {
+        try {
+          await navigator.clipboard.writeText(address);
+        } catch (_) {
+          const area = document.createElement('textarea');
+          area.value = address;
+          area.setAttribute('readonly', '');
+          area.style.position = 'fixed';
+          area.style.opacity = '0';
+          document.body.appendChild(area);
+          area.select();
+          document.execCommand('copy');
+          area.remove();
+        }
+
+        button.textContent = 'Copied';
+        status.classList.add('visible');
+
+        window.setTimeout(() => {
+          button.textContent = 'Copy address';
+          status.classList.remove('visible');
+        }, 1800);
+      }
+
+      button.addEventListener('click', copyAddress);
+    })();
+  </script>
+</body>
+</html>
