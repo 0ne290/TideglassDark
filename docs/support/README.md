@@ -22,3 +22,10 @@ Then the support page URL will be:
 Use that HTTPS URL in JetBrains Marketplace under:
 
 **Plugin Admin → Monetization → Donation link**
+
+## GitHub Pages entry point
+
+The repository also contains `docs/index.html`, because GitHub Pages requires an
+`index.html` file at the top level of the selected publishing source (`/docs`).
+It redirects to this `/support/` page.
+
