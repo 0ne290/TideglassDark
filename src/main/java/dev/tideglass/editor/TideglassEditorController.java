@@ -1,7 +1,7 @@
 package dev.tideglass.editor;
 
 import com.intellij.openapi.Disposable;
-import com.intellij.openapi.application.ApplicationManager;
+import javax.swing.SwingUtilities;
 import com.intellij.openapi.editor.Editor;
 import com.intellij.openapi.editor.event.DocumentEvent;
 import com.intellij.openapi.editor.event.DocumentListener;
@@ -42,7 +42,7 @@ final class TideglassEditorController implements Disposable {
 
     private void scheduleRebuild() {
         if (!queued.compareAndSet(false, true)) return;
-        ApplicationManager.getApplication().invokeLater(() -> {
+        SwingUtilities.invokeLater(() -> {
             queued.set(false);
             if (!editor.isDisposed()) rebuild();
         });

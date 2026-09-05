@@ -50,6 +50,11 @@
 
 ## Compatibility
 
+### 1.0.1 compatibility fix
+
+Version 1.0.1 removes a problematic IntelliJ Platform `ApplicationManager` linkage from the small C# editor overlay and schedules rebuilds directly on the Swing EDT. This change is intended to resolve Plugin Verifier errors reported against IntelliJ Platform 2026.2.x and 2026.3 EAP.
+
+
 Tideglass Dark targets **IntelliJ Platform 2026.2 (`262`) and later**.
 
 The plugin declares only the common IntelliJ Platform module dependency, so it is designed to load in IntelliJ-based IDEs that provide that platform module. Product- and language-specific color keys are used only where the host IDE exposes them.
@@ -144,6 +149,12 @@ Issues and pull requests are welcome. For visual changes, please include:
 - what you expected to see.
 
 Changes to the core palette should be conservative: consistency is more important than adding another color.
+
+## Support
+
+Tideglass Dark is free. Optional donations are documented on the static support page under [`docs/support/`](docs/support/).
+
+For JetBrains Marketplace, publish that page with GitHub Pages and use its HTTPS URL in **Monetization → Donation link**.
 
 ## License
 
